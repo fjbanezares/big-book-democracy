@@ -1,0 +1,87 @@
+\documentclass[12pt,twoside,openany]{book}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[english]{babel}
+
+% Amazon KDP Paperback standard A5 (148 x 210 mm)
+\usepackage[a5paper, top=20mm, bottom=20mm, inner=20mm, outer=15mm, footskip=10mm]{geometry}
+
+\usepackage{titlesec}
+\usepackage{fancyhdr}
+\usepackage{setspace}
+\usepackage{graphicx}
+\graphicspath{ {images/} }
+\usepackage{needspace}
+\usepackage{microtype}
+\usepackage{csquotes}
+\usepackage[scaled=1.08]{ebgaramond}
+\usepackage[parfill]{parskip}
+\usepackage{xcolor}
+\usepackage[export]{adjustbox}
+\usepackage{url}
+\usepackage[hidelinks]{hyperref}
+
+\setstretch{1.32}
+
+\usepackage{caption}
+\captionsetup[figure]{font={small,it}, labelformat=empty, skip=6pt, justification=centering}
+
+\titleformat{\chapter}[display]
+  {\normalfont\Huge\bfseries\centering}{\chaptertitlename\ \thechapter}{6pt}{\Huge}
+\titlespacing*{\chapter}{0pt}{10pt}{24pt}
+
+\setlength{\headheight}{16pt}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[LE,RO]{\small\thepage}
+\fancyhead[RE]{\small\itshape\nouppercase{The Big Book of Democracy}}
+\fancyhead[LO]{\small\itshape\nouppercase{\leftmark}}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\chaptermark}[1]{\markboth{#1}{}}
+
+\begin{document}
+
+\frontmatter
+
+% Portada interior (Title Page)
+\begin{titlepage}
+    \centering
+    \vspace*{2.5cm}
+    {\Huge \textbf{The Big Book of Democracy} \par}
+    \vspace{1cm}
+    {\Large \textit{Toward an Informed and Shared Democracy} \par}
+    \vfill
+    {\Large A Glimpse of Light \par}
+    \vspace*{2.5cm}
+\end{titlepage}
+
+% Copyright Page
+\newpage
+\thispagestyle{empty}
+\vspace*{11cm}
+\begin{center}
+    \small
+    \textbf{The Big Book of Democracy} \\
+    \textit{Toward an Informed and Shared Democracy} \\
+    \vspace{0.5cm}
+    \copyright\ 2026 A Glimpse of Light \\
+    All rights reserved. \\
+    Published on Amazon KDP (Paperback Edition) \\
+\end{center}
+
+\tableofcontents
+
+\mainmatter
+
+\input{capitulos/cap_00_00_intro.tex}
+\newpage
+
+\input{capitulos/cap_01_01_origen_2011.tex}
+\newpage
+
+\input{capitulos/cap_02_02_lecciones_brexit_2018.tex}
+\newpage
+
+
+\end{document}

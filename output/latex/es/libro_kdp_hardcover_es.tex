@@ -1,0 +1,98 @@
+\documentclass[12pt,twoside,openright]{book}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish,es-noquoting]{babel}
+
+% Amazon KDP Hardcover standard 5.5 x 8.5 inches (139.7 x 215.9 mm)
+\usepackage[paperwidth=5.5in, paperheight=8.5in, top=24mm, bottom=24mm, inner=24mm, outer=20mm, footskip=12mm]{geometry}
+
+\usepackage{titlesec}
+\usepackage{fancyhdr}
+\usepackage{setspace}
+\usepackage{graphicx}
+\graphicspath{ {images/} }
+\usepackage{needspace}
+\usepackage{microtype}
+\usepackage{csquotes}
+\usepackage[scaled=1.08]{ebgaramond}
+\usepackage[parfill]{parskip}
+\usepackage{xcolor}
+\usepackage[export]{adjustbox}
+\usepackage{emptypage}
+\usepackage{url}
+\usepackage[hidelinks]{hyperref}
+
+\setstretch{1.40}
+
+\usepackage{caption}
+\captionsetup[figure]{font={small,it}, labelformat=empty, skip=6pt, justification=centering}
+
+\titleformat{\chapter}[display]
+  {\normalfont\Huge\bfseries\centering}{\chaptertitlename\ \thechapter}{6pt}{\Huge}
+\titlespacing*{\chapter}{0pt}{14pt}{28pt}
+
+\setlength{\headheight}{16pt}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[LE,RO]{\small\thepage}
+\fancyhead[RE]{\small\itshape\nouppercase{El Gran Libro de la Democracia}}
+\fancyhead[LO]{\small\itshape\nouppercase{\leftmark}}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\chaptermark}[1]{\markboth{#1}{}}
+
+\begin{document}
+
+\frontmatter
+
+% Portadilla (Half-Title)
+\thispagestyle{empty}
+\vspace*{5cm}
+\begin{center}
+    {\LARGE \textbf{El Gran Libro de la Democracia}}
+\end{center}
+\cleardoublepage
+
+% Portada Principal (Full Title Page)
+\begin{titlepage}
+    \centering
+    \vspace*{2.5cm}
+    {\Huge \textbf{El Gran Libro de la Democracia} \par}
+    \vspace{0.9cm}
+    {\Large \textit{Hacia una democracia informada y compartida} \par}
+    \vfill
+    {\large \textbf{A Glimpse of Light} \par}
+    \vspace*{2cm}
+\end{titlepage}
+\cleardoublepage
+
+% Copyright Page
+\thispagestyle{empty}
+\vspace*{11cm}
+\begin{center}
+    \small
+    \textbf{El Gran Libro de la Democracia} \\
+    \textit{Hacia una democracia informada y compartida} \\
+    \vspace{0.5cm}
+    \copyright\ 2026 A Glimpse of Light \\
+    Todos los derechos reservados. \\
+    Publicado en Amazon KDP (Edición Tapa Dura) \\
+\end{center}
+\cleardoublepage
+
+\tableofcontents
+\cleardoublepage
+
+\mainmatter
+
+\input{capitulos/cap_00_00_intro.tex}
+\cleardoublepage
+
+\input{capitulos/cap_01_01_origen_2011.tex}
+\cleardoublepage
+
+\input{capitulos/cap_02_02_lecciones_brexit_2018.tex}
+\cleardoublepage
+
+
+\end{document}

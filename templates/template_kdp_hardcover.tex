@@ -1,0 +1,90 @@
+\documentclass[12pt,twoside,openright]{book}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[{{LANG}}]{babel}
+
+% Amazon KDP Hardcover standard 5.5 x 8.5 inches (139.7 x 215.9 mm)
+\usepackage[paperwidth=5.5in, paperheight=8.5in, top=24mm, bottom=24mm, inner=24mm, outer=20mm, footskip=12mm]{geometry}
+
+\usepackage{titlesec}
+\usepackage{fancyhdr}
+\usepackage{setspace}
+\usepackage{graphicx}
+\graphicspath{ {images/} }
+\usepackage{needspace}
+\usepackage{microtype}
+\usepackage{csquotes}
+\usepackage[scaled=1.08]{ebgaramond}
+\usepackage[parfill]{parskip}
+\usepackage{xcolor}
+\usepackage[export]{adjustbox}
+\usepackage{emptypage}
+\usepackage{url}
+\usepackage[hidelinks]{hyperref}
+
+\setstretch{1.40}
+
+\usepackage{caption}
+\captionsetup[figure]{font={small,it}, labelformat=empty, skip=6pt, justification=centering}
+
+\titleformat{\chapter}[display]
+  {\normalfont\Huge\bfseries\centering}{\chaptertitlename\ \thechapter}{6pt}{\Huge}
+\titlespacing*{\chapter}{0pt}{14pt}{28pt}
+
+\setlength{\headheight}{16pt}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[LE,RO]{\small\thepage}
+\fancyhead[RE]{\small\itshape\nouppercase{{{BOOK_TITLE}}}}
+\fancyhead[LO]{\small\itshape\nouppercase{\leftmark}}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\chaptermark}[1]{\markboth{#1}{}}
+
+\begin{document}
+
+\frontmatter
+
+% Portadilla (Half-Title)
+\thispagestyle{empty}
+\vspace*{5cm}
+\begin{center}
+    {\LARGE \textbf{{{BOOK_TITLE}}}}
+\end{center}
+\cleardoublepage
+
+% Portada Principal (Full Title Page)
+\begin{titlepage}
+    \centering
+    \vspace*{2.5cm}
+    {\Huge \textbf{{{BOOK_TITLE}}} \par}
+    \vspace{0.9cm}
+    {\Large \textit{{{SUBTITLE}}} \par}
+    \vfill
+    {\large \textbf{{{AUTHOR}}} \par}
+    \vspace*{2cm}
+\end{titlepage}
+\cleardoublepage
+
+% Copyright Page
+\thispagestyle{empty}
+\vspace*{11cm}
+\begin{center}
+    \small
+    \textbf{{{BOOK_TITLE}}} \\
+    \textit{{{SUBTITLE}}} \\
+    \vspace{0.5cm}
+    \copyright\ {{YEAR}} {{AUTHOR}} \\
+    {{RIGHTS}} \\
+    {{KDP_NOTE}} \\
+\end{center}
+\cleardoublepage
+
+\tableofcontents
+\cleardoublepage
+
+\mainmatter
+
+{{CONTENT}}
+
+\end{document}

@@ -1,0 +1,150 @@
+@charset "utf-8";
+
+body {
+    font-family: "Georgia", "Palatino Linotype", "Book Antiqua", serif;
+    line-height: 1.65;
+    margin: 5% 5%;
+    text-align: justify;
+    color: #1a1a1a;
+}
+
+h1 {
+    font-size: 1.8em;
+    font-weight: bold;
+    text-align: center;
+    margin-top: 1.5em;
+    margin-bottom: 0.9em;
+    page-break-before: always;
+    color: #111111;
+}
+
+h2 {
+    font-size: 1.3em;
+    font-weight: 600;
+    margin-top: 1.3em;
+    margin-bottom: 0.5em;
+    color: #222222;
+}
+
+h3 {
+    font-size: 1.12em;
+    font-weight: 600;
+    margin-top: 1.1em;
+    margin-bottom: 0.4em;
+    color: #333333;
+}
+
+p {
+    margin-top: 0;
+    margin-bottom: 0.8em;
+    text-indent: 1.2em;
+}
+
+p.no-indent {
+    text-indent: 0;
+}
+
+blockquote {
+    margin: 1.2em 1.5em;
+    padding-left: 1em;
+    border-left: 3px solid #999999;
+    font-style: italic;
+    color: #333333;
+}
+
+blockquote p {
+    text-indent: 0;
+}
+
+.cover-page {
+    text-align: center;
+    margin: 0;
+    padding: 0;
+    page-break-before: always;
+    page-break-after: always;
+}
+
+.cover-img {
+    max-width: 100%;
+    max-height: 100vh;
+    height: auto;
+    object-fit: contain;
+}
+
+.title-page {
+    text-align: center;
+    page-break-before: always;
+    page-break-after: always;
+    padding-top: 18%;
+}
+
+.title-page h1 {
+    font-size: 2.1em;
+    margin-bottom: 0.4em;
+    page-break-before: auto;
+}
+
+.title-page .subtitle {
+    font-size: 1.25em;
+    font-style: italic;
+    color: #555555;
+    margin-bottom: 2em;
+}
+
+.title-page .author {
+    font-size: 1.15em;
+    font-weight: bold;
+    margin-top: 3em;
+}
+
+.copyright-page {
+    font-size: 0.88em;
+    text-align: center;
+    page-break-before: always;
+    padding-top: 38%;
+    color: #555555;
+}
+
+.copyright-page p {
+    text-indent: 0;
+}
+
+.chapter-illustration {
+    text-align: center;
+    margin: 1.4em auto;
+    page-break-inside: avoid;
+}
+
+.chapter-illustration img {
+    max-width: 92%;
+    height: auto;
+    border-radius: 4px;
+}
+
+.caption {
+    font-size: 0.85em;
+    font-style: italic;
+    color: #555555;
+    margin-top: 0.4em;
+    text-align: center;
+    text-indent: 0;
+}
+
+@media (prefers-color-scheme: dark) {
+    body {
+        color: #e4e4e4;
+        background-color: #121212;
+    }
+    h1, h2, h3 {
+        color: #ffffff;
+    }
+    blockquote {
+        color: #cccccc;
+        border-left-color: #666666;
+    }
+    .title-page .subtitle,
+    .caption,
+    .copyright-page {
+        color: #aaaaaa;
+    }
+}

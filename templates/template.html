@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="{{DEFAULT_LANG}}">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{PAGE_TITLE}}</title>
+    <link rel="stylesheet" href="shared/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=EB+Garamond:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body class="lang-{{DEFAULT_LANG}}">
+    <div class="scroll-progress"></div>
+    <div class="sidebar-overlay"></div>
+
+    <aside class="sidebar">
+        <div class="sidebar-header">
+            <a href="index.html" class="logo-link">
+                <div class="sidebar-logo">{{SHORT_BRAND}}</div>
+            </a>
+            <button class="toggle-btn" aria-label="Menu">☰</button>
+        </div>
+        <nav class="sidebar-nav">
+            <!-- Populated dynamically by shared/script.js -->
+        </nav>
+        <div class="sidebar-footer">© {{AUTHOR}} {{YEAR}}</div>
+    </aside>
+
+    <main class="main-content">
+        <div class="top-header-controls">
+            <a href="index.html" class="library-quick-link">
+                📚 {{LIBRARY_LABELS_HTML}}
+            </a>
+            <div class="lang-selector-elegant">
+                <button class="lang-current-trigger" type="button">
+                    <span class="flag">{{DEFAULT_FLAG}}</span> <span>{{DEFAULT_LANG_NAME}}</span>
+                </button>
+                <div class="lang-dropdown-menu">
+                    {{LANG_OPTIONS_HTML}}
+                </div>
+            </div>
+        </div>
+
+        <header class="mobile-header">
+            <button class="toggle-btn" aria-label="Menu">☰</button>
+            <div class="sidebar-logo">{{SHORT_BRAND}}</div>
+        </header>
+
+        {{HERO_SECTION}}
+
+        <div class="story-container">
+            {{MULTILINGUAL_CONTENT}}
+        </div>
+
+        <nav class="chapter-pager">
+            <span>{{PREV_LINK}}</span>
+            <span>{{NEXT_LINK}}</span>
+        </nav>
+
+        <div class="linktree-subtle">
+            {{LINKTREE_BLOCK}}
+        </div>
+    </main>
+
+    <script src="shared/script.js"></script>
+</body>
+
+</html>

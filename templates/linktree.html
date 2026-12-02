@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="{{DEFAULT_LANG}}">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{BOOK_TITLE}} — Linktree</title>
+    <link rel="stylesheet" href="shared/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=EB+Garamond:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        .lt-wrapper {
+            max-width: 520px;
+            margin: 6rem auto 4rem;
+            padding: 0 1.5rem;
+            text-align: center;
+        }
+        .lt-wrapper h1 {
+            font-family: var(--font-serif);
+            color: var(--accent-color);
+            font-size: 2rem;
+            margin-bottom: 0.5rem;
+        }
+        .lt-wrapper .lt-sub {
+            font-family: var(--font-text);
+            font-style: italic;
+            font-size: 1.2rem;
+            color: #bbb;
+            margin-bottom: 2.2rem;
+        }
+        .lt-links {
+            display: flex;
+            flex-direction: column;
+            gap: 0.9rem;
+        }
+        .lt-btn {
+            display: block;
+            padding: 1rem 1.4rem;
+            border-radius: 12px;
+            background: var(--card-bg);
+            border: 1px solid rgba(197, 160, 89, 0.35);
+            color: #fff;
+            text-decoration: none;
+            font-weight: 500;
+            transition: transform 0.2s, border-color 0.2s, background 0.2s;
+        }
+        .lt-btn:hover {
+            transform: translateY(-2px);
+            border-color: var(--accent-color);
+            background: rgba(197, 160, 89, 0.12);
+        }
+    </style>
+</head>
+
+<body class="library-page lang-{{DEFAULT_LANG}}">
+    <main class="main-content">
+        <div class="top-header-controls">
+            <a href="index.html" class="library-quick-link">
+                📚 {{LIBRARY_LABELS_HTML}}
+            </a>
+            <div class="lang-selector-elegant">
+                <button class="lang-current-trigger" type="button">
+                    <span class="flag">{{DEFAULT_FLAG}}</span> <span>{{DEFAULT_LANG_NAME}}</span>
+                </button>
+                <div class="lang-dropdown-menu">
+                    {{LANG_OPTIONS_HTML}}
+                </div>
+            </div>
+        </div>
+
+        <div class="lt-wrapper">
+            <h1>{{BOOK_TITLES_HTML}}</h1>
+            <p class="lt-sub">{{BOOK_SUBTITLES_HTML}}</p>
+            <div class="lt-links">
+                <a class="lt-btn" href="index.html">
+                    <span class="es">📖 Leer el libro (Biblioteca)</span>
+                    <span class="en">📖 Read the Book (Library)</span>
+                </a>
+                <a class="lt-btn" href="{{WEBSITE}}" target="_blank" rel="noopener">
+                    <span class="es">🌐 Blog: A Glimpse of Light into the Darkness</span>
+                    <span class="en">🌐 Blog: A Glimpse of Light into the Darkness</span>
+                </a>
+            </div>
+        </div>
+    </main>
+    <script src="shared/script.js"></script>
+</body>
+
+</html>

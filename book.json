@@ -1,0 +1,123 @@
+{
+  "slug": "big-book-democracy",
+  "short_brand": "DEMOCRACY",
+  "author": "A Glimpse of Light",
+  "year": "2026",
+  "publisher": "Edición Independiente",
+  "website": "https://aglimpseoflightintothedarkness.pazaresosset.es",
+  "linktree_url": "linktree.html",
+  "default_language": "es",
+  "active_languages": ["es", "en"],
+  "theme": {
+    "bg": "#0b0b0b",
+    "card_bg": "#141414",
+    "text": "#f0f0f0",
+    "accent": "#c5a059",
+    "accent_hover": "#e0bc7a"
+  },
+  "cover_image": "cover.png",
+  "languages": {
+    "es": {
+      "name": "Castellano",
+      "flag": "🇪🇸",
+      "babel": "spanish,es-noquoting",
+      "dir": "ltr",
+      "title": "El Gran Libro de la Democracia",
+      "subtitle": "Hacia una democracia informada y compartida",
+      "rights": "Todos los derechos reservados.",
+      "kdp_paperback_note": "Publicado en Amazon KDP (Edición Tapa Blanda)",
+      "kdp_hardcover_note": "Publicado en Amazon KDP (Edición Tapa Dura)",
+      "ui": {
+        "library": "Biblioteca",
+        "toc": "Índice",
+        "cover": "Portada",
+        "title_page": "Portada Interior",
+        "copyright": "Créditos",
+        "begin_reading": "Comenzar a leer",
+        "prev_chapter": "Anterior",
+        "next_chapter": "Siguiente",
+        "linktree_prefix": "Si quieres conocer más sobre el proyecto o colaborar, accede a nuestro",
+        "linktree_label": "Linktree"
+      }
+    },
+    "en": {
+      "name": "English",
+      "flag": "🇬🇧",
+      "babel": "english",
+      "dir": "ltr",
+      "title": "The Big Book of Democracy",
+      "subtitle": "Toward an Informed and Shared Democracy",
+      "rights": "All rights reserved.",
+      "kdp_paperback_note": "Published on Amazon KDP (Paperback Edition)",
+      "kdp_hardcover_note": "Published on Amazon KDP (Hardcover Edition)",
+      "ui": {
+        "library": "Library",
+        "toc": "Table of Contents",
+        "cover": "Cover",
+        "title_page": "Title Page",
+        "copyright": "Copyright",
+        "begin_reading": "Begin Reading",
+        "prev_chapter": "Previous",
+        "next_chapter": "Next",
+        "linktree_prefix": "If you want to know more about the project or collaborate, access our",
+        "linktree_label": "Linktree"
+      }
+    }
+  },
+  "chapters": [
+    {
+      "id": "00_intro",
+      "icon": "0",
+      "type": "frontmatter",
+      "files": {
+        "es": "00_introduccion.md",
+        "en": "00_introduction.md"
+      },
+      "nav_labels": {
+        "es": "Introducción",
+        "en": "Introduction"
+      },
+      "image": "",
+      "captions": {
+        "es": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "01_origen_2011",
+      "icon": "1",
+      "type": "chapter",
+      "files": {
+        "es": "01_origen_2011.txt",
+        "en": "01_origin_2011.txt"
+      },
+      "nav_labels": {
+        "es": "El origen (2011)",
+        "en": "The Origin (2011)"
+      },
+      "image": "",
+      "captions": {
+        "es": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "02_lecciones_brexit_2018",
+      "icon": "2",
+      "type": "chapter",
+      "files": {
+        "es": "02_lecciones_brexit_2018.txt",
+        "en": "02_brexit_lessons_2018.txt"
+      },
+      "nav_labels": {
+        "es": "Lecciones del Brexit (2018)",
+        "en": "Lessons from Brexit (2018)"
+      },
+      "image": "",
+      "captions": {
+        "es": "",
+        "en": ""
+      }
+    }
+  ]
+}
